@@ -11,6 +11,20 @@ The Chrome Extension In Harry Potter Theme.
 A lightweight, cinematic Google Chrome New Tab extension (Manifest V3) featuring **eight original wizarding-inspired themes**, **independent house color accents**, **subtle 3D mouse parallax**, glassmorphic search and shortcuts, procedural offline ambient soundscapes, and zero external runtime dependencies.
 
 ---
+The step-by-step procedure for installing is extension provided below.
+
+1. **Download & unzip the file**
+Download `wizarding-world-chrome-extension.zip`, right-click it, and choose **Extract All** (Windows) or double-click it (Mac) so you get a regular `wizarding-world-newtab` folder. Move that folder somewhere permanent (such as `Documents`)—Chrome needs to keep reading it from that location.
+2. **Open Chrome's Extensions page**
+Open Google Chrome, type `chrome://extensions/` in the address bar, and press **Enter**.
+3. **Turn on Developer mode**
+Toggle the **Developer mode** switch on in the top-right corner of the page.
+4. **Load the extension**
+Click **Load unpacked** in the top-left toolbar, then select the extracted `wizarding-world-newtab` folder (the folder that contains `manifest.json`).
+5. **Confirm your New Tab page**
+Open a new tab (`Ctrl + T` on Windows/Linux or `Cmd + T` on Mac). If Chrome shows a confirmation banner asking whether to keep the new tab page, click **Keep it**.
+
+Whenever you download a newer version, replace the files in that same folder and click the **Reload (↻)** icon on the extension card in `chrome://extensions/`.
 
 ## Themes
 
