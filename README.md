@@ -11,9 +11,8 @@ The Chrome Extension In Harry Potter Theme.
 A lightweight, cinematic Google Chrome New Tab extension (Manifest V3) featuring **eight original wizarding-inspired themes**, **independent house color accents**, **subtle 3D mouse parallax**, glassmorphic search and shortcuts, procedural offline ambient soundscapes, and zero external runtime dependencies.
 
 ---
-1-
-<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/54a02142-bcfc-4b85-8a2a-2de93df84f7b" />
-2-
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/54a02142-bcfc-4b85-8a2a-2de93df84f7b" />
+
 
 
 The step-by-step procedure for installing is extension provided below.
