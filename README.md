@@ -57,7 +57,7 @@ Whenever you download a newer version, replace the files in that same folder and
 
 1. Clone this repository or unzip `wizarding-world-chrome-extension.zip`:
    ```bash
-   git clone https://github.com/<your-username>/wizarding-world-newtab.git
+   git clone https://github.com/<Meempol>/wizarding-world-newtab.git
    ```
 2. Open Chrome and navigate to `chrome://extensions/`.
 3. Toggle **Developer mode** on (top-right corner).
