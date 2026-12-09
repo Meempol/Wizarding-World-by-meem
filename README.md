@@ -12,6 +12,7 @@ A lightweight, cinematic Google Chrome New Tab extension (Manifest V3) featuring
 
 ---
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/54a02142-bcfc-4b85-8a2a-2de93df84f7b" />
+
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/42762761-1b88-4da1-899e-405ce6ba5ae0" />
 
 
